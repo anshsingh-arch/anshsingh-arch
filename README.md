@@ -35,6 +35,12 @@
 | [**VIDYAQUEST**](https://github.com/anshsingh-arch/VIDYAQUEST) | AI-assisted learning with virtual labs | Next.js, Three.js, Express |
 | [**JCB Digger**](https://github.com/anshsingh-arch/aloochaat) | Hand-controlled 3D excavator simulator | MediaPipe, Three.js, React |
 
+## 🚀 Space Shooter
+
+<div align="center">
+  <img src="game.gif" alt="Spaceship shooting my contribution graph" width="100%" />
+</div>
+
 ## 📊 GitHub Activity
 
 <div align="center">
